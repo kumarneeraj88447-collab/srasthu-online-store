@@ -1,3 +1,39 @@
+# Sri Rasthu Swagruha Foods
+
+**[View live website ↗](https://www.srirasthuswagruhafoods.in/)** · [Developer portfolio](https://github.com/kumarneeraj88447-collab)
+
+A shopper can narrow the menu to one of eight categories, choose a pack size and review the cart before contacting the store.
+
+**My role at UniScale Digital** — Website design, frontend development and deployment on Vercel.
+
+## Catalogue and cart
+
+Browse a category such as Traditional Sweets, select a product and change its pack size. Check the cart to see the selected variant.
+
+## Technology
+
+React · TypeScript · TanStack Start · Tailwind CSS · Vitest
+
+## Run locally
+
+With Node.js and npm installed, run these commands from the repository root.
+
+```sh
+npm install
+npm run dev
+```
+
+The development server uses `http://127.0.0.1:5173`. Review `.env.example` for local settings. Run `npm test` for the Vitest suite.
+
+To create a production build, run `npm run build`.
+
+## Source
+
+This portfolio fork is based on [karthikkandhimalla/srasthu-online-store](https://github.com/karthikkandhimalla/srasthu-online-store). The live link points to the client website.
+
+<details>
+<summary>Original project documentation</summary>
+
 # Sri Rasthu Online Store
 
 IMPORTANT ASSET INSTRUCTIONS:
@@ -36,3 +72,5 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+</details>
